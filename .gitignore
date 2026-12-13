@@ -1,0 +1,22 @@
+server.key
+*.key
+*.db
+*.log
+*.user
+*.tgz
+*.zip
+*.rar
+build/
+build-*/
+.qtcreator/
+.qmlls.ini
+__pycache__/
+_backup_*/
+Claude outputs/
+installer/
+build-installer.bat
+scripts/build-client-installer.ps1
+certs/
+*.crt
+*.pem
+tests/
